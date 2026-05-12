@@ -2,7 +2,7 @@
 
 **Manuscript Title**: MCV-PatchTST: Multi-Scale Cross-Variate Patch Transformers for Household Short-Term Load Forecasting
 
-**Submission ID**: [Your Submission ID]
+**Submission ID**: a001a83c-153f-4d43-ace5-5d407049e2cf
 
 **Date**: January 2025
 
@@ -48,7 +48,7 @@ under the Creative Commons Attribution 4.0 International (CC BY 4.0) license [Ci
 Hebrail, G., & Berard, A. (2012). DOI: 10.24432/C58K54].
 
 All source code for model implementation, training, evaluation, and ablation studies is 
-publicly available at https://github.com/[yourusername]/mcv-patchtst under the MIT License. 
+publicly available at https://github.com/moiz-q/mcv-patchtst under the MIT License. 
 The repository includes:
 - Complete model implementation (mcv_patchtst/ directory)
 - Data preprocessing pipeline with exact steps documented
@@ -58,9 +58,9 @@ The repository includes:
 - Detailed documentation and reproduction instructions
 
 Trained model checkpoints for all temporal resolutions (minutely, hourly, daily, weekly) 
-and baseline models are available via Zenodo [DOI: 10.5281/zenodo.XXXXXXX] or from the 
-corresponding author upon reasonable request. Each checkpoint includes model weights, 
-training configuration, normalization statistics, and training history.
+and baseline models are available from the corresponding author upon reasonable request. 
+Each checkpoint includes model weights, training configuration, normalization statistics, 
+and training history.
 
 Preprocessing scripts, configuration files, and complete experimental results (including 
 ablation studies and baseline comparisons) are included in the GitHub repository under 
@@ -69,14 +69,14 @@ the results/ directory.
 
 **Additional Materials Provided**:
 
-1. **GitHub Repository**: https://github.com/[yourusername]/mcv-patchtst
+1. **GitHub Repository**: https://github.com/moiz-q/mcv-patchtst
    - Complete source code
    - Documentation (README.md, REPRODUCIBILITY.md, DATA_AVAILABILITY.md)
    - Example usage and tutorials
    - Issue tracker for community support
 
-2. **Zenodo Repository**: [DOI: 10.5281/zenodo.XXXXXXX]
-   - Trained model checkpoints (~500 MB total)
+2. **Model Checkpoints**: Available from corresponding author upon reasonable request
+   - Trained model checkpoints for all resolutions (~500 MB total)
    - Ablation study checkpoints
    - Normalization statistics
    - Training histories
@@ -84,7 +84,6 @@ the results/ directory.
 3. **Supplementary Materials** (attached to submission):
    - DATA_AVAILABILITY.md: Detailed data access information
    - REPRODUCIBILITY.md: Step-by-step reproduction guide
-   - INSTALLATION.md: Installation instructions
    - Ablation study results (JSON format)
    - Statistical significance tests
 
@@ -295,7 +294,7 @@ Common issues and solutions documented in REPRODUCIBILITY.md
 - Examples and tutorials
 - Issue tracker
 
-**2. Model Checkpoints** (Zenodo):
+**2. Model Checkpoints** (Available upon request):
 - Trained models for all resolutions
 - Ablation study checkpoints
 - Normalization statistics
@@ -350,7 +349,7 @@ facilitate reproducibility and future research.
 4. ✅ Statistical significance tests
 5. ✅ Standard deviations and confidence intervals
 6. ✅ Public GitHub repository
-7. ✅ Zenodo repository for checkpoints
+7. ✅ Model checkpoints available upon request
 8. ✅ Comprehensive documentation
 
 ### Revisions:
@@ -397,11 +396,9 @@ Corresponding Author
 2. Supplementary Materials (ZIP file)
 3. Data Availability Statement (separate document)
 4. GitHub repository link
-5. Zenodo repository link (or DOI upon acceptance)
 
-**Repository Links**:
-- GitHub: https://github.com/[yourusername]/mcv-patchtst
-- Zenodo: https://zenodo.org/record/XXXXXXX (to be finalized)
+**Repository Link**:
+- GitHub: https://github.com/moiz-q/mcv-patchtst
 
 ---
 
