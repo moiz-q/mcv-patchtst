@@ -1,0 +1,35 @@
+# MCV-PatchTST Configuration for Weekly Forecasting
+# Predicts 4 weeks ahead using 12 weeks of historical data
+# Validates: Requirements 13.1, 13.3
+
+data:
+  path: "data/household_power_consumption.txt"
+  resolution: weekly
+  lookback: 12             # 12 weeks of historical data
+  horizon: 4               # Predict 4 weeks ahead
+  train_ratio: 0.6
+  val_ratio: 0.2
+
+model:
+  d_model: 32              # Smaller model for weekly data
+  patch_sizes: [2, 3, 4]   # 2-week, 3-week, 4-week (monthly) patches
+  n_heads: 2
+  n_layers: 2              # Fewer layers for shorter sequences
+  d_ff: 128
+  dropout: 0.2             # Higher dropout for smallest dataset
+  use_multi_scale: true
+  use_cross_variate: true
+  use_global_pos: true
+
+training:
+  learning_rate: 0.0005    # Higher LR for smaller model
+  weight_decay: 0.00002
+  batch_size: 16           # Smaller batch for weekly data
+  max_epochs: 200
+  patience: 20
+  scheduler: cosine
+
+experiment:
+  name: mcv_patchtst_weekly
+  seed: 42
+  checkpoint_dir: checkpoints/mcv_patchtst_weekly

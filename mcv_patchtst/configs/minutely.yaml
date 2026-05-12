@@ -1,0 +1,35 @@
+# MCV-PatchTST Configuration for Minutely Forecasting
+# Predicts 60 minutes ahead using 360 minutes (6 hours) of historical data
+# Validates: Requirements 13.1, 13.3
+
+data:
+  path: "data/household_power_consumption.txt"
+  resolution: minutely
+  lookback: 360            # 6 hours of minutely data
+  horizon: 60              # Predict 60 minutes ahead
+  train_ratio: 0.6
+  val_ratio: 0.2
+
+model:
+  d_model: 256             # Larger model for minutely data
+  patch_sizes: [15, 30, 60]  # 15-min, 30-min, 60-min patches
+  n_heads: 8
+  n_layers: 4              # More layers for longer sequences
+  d_ff: 1024
+  dropout: 0.1
+  use_multi_scale: true
+  use_cross_variate: true
+  use_global_pos: true
+
+training:
+  learning_rate: 0.00005   # Lower LR for larger model
+  weight_decay: 0.00001
+  batch_size: 32           # Smaller batch due to longer sequences
+  max_epochs: 100
+  patience: 10
+  scheduler: cosine
+
+experiment:
+  name: mcv_patchtst_minutely
+  seed: 42
+  checkpoint_dir: checkpoints/mcv_patchtst_minutely

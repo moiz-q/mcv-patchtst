@@ -1,0 +1,152 @@
+{
+  "timestamp": "2025-12-29T12:51:42.476636",
+  "config": {
+    "resolution": "hourly",
+    "lookback": 96,
+    "horizon": 24,
+    "d_model": 128,
+    "n_layers": 3,
+    "n_heads": 8,
+    "patch_sizes": [
+      8,
+      16,
+      24
+    ],
+    "max_epochs": 100,
+    "patience": 10,
+    "seed": 42
+  },
+  "results": {
+    "full": {
+      "variant": {
+        "name": "Full MCV-PatchTST",
+        "use_multi_scale": true,
+        "use_cross_variate": true,
+        "use_global_pos": true
+      },
+      "test_metrics": {
+        "mae": 1.5129050578770489,
+        "mse": 8.057858413795175,
+        "rmse": 2.838636717474636,
+        "mape": 107.46406986479724,
+        "r2": 0.9988504087189839
+      },
+      "total_parameters": 729883,
+      "component_parameters": {
+        "multi_scale_patch": 19331,
+        "cross_variate_attention": 66304,
+        "positional_encoding": 12288,
+        "encoder": 595072,
+        "prediction_head": 36888,
+        "total": 729883
+      },
+      "best_val_loss": 0.6608441685126206,
+      "best_epoch": 10,
+      "total_epochs": 21
+    },
+    "no_multi_scale": {
+      "variant": {
+        "name": "No Multi-Scale",
+        "use_multi_scale": false,
+        "use_cross_variate": true,
+        "use_global_pos": true
+      },
+      "test_metrics": {
+        "mae": 1.517944047723019,
+        "mse": 7.989427844434521,
+        "rmse": 2.826557596164373,
+        "mape": 110.46463201455674,
+        "r2": 0.9988601715097717
+      },
+      "total_parameters": 694296,
+      "component_parameters": {
+        "single_scale_patch": 2176,
+        "cross_variate_attention": 66304,
+        "positional_encoding": 12288,
+        "encoder": 595072,
+        "prediction_head": 18456,
+        "total": 694296
+      },
+      "best_val_loss": 0.658093438945084,
+      "best_epoch": 11,
+      "total_epochs": 22
+    },
+    "no_cross_variate": {
+      "variant": {
+        "name": "No Cross-Variate",
+        "use_multi_scale": true,
+        "use_cross_variate": false,
+        "use_global_pos": true
+      },
+      "test_metrics": {
+        "mae": 1.536248246482334,
+        "mse": 8.129134571981991,
+        "rmse": 2.851163722409148,
+        "mape": 110.95438356930775,
+        "r2": 0.9988402399562943
+      },
+      "total_parameters": 663579,
+      "component_parameters": {
+        "multi_scale_patch": 19331,
+        "positional_encoding": 12288,
+        "encoder": 595072,
+        "prediction_head": 36888,
+        "total": 663579
+      },
+      "best_val_loss": 0.6655971244952389,
+      "best_epoch": 9,
+      "total_epochs": 20
+    },
+    "no_global_pos": {
+      "variant": {
+        "name": "No Global Positional",
+        "use_multi_scale": true,
+        "use_cross_variate": true,
+        "use_global_pos": false
+      },
+      "test_metrics": {
+        "mae": 1.5370584010235742,
+        "mse": 8.083656499502947,
+        "rmse": 2.843177183979737,
+        "mape": 114.05298442559821,
+        "r2": 0.9988467281809459
+      },
+      "total_parameters": 717595,
+      "component_parameters": {
+        "multi_scale_patch": 19331,
+        "cross_variate_attention": 66304,
+        "encoder": 595072,
+        "prediction_head": 36888,
+        "total": 717595
+      },
+      "best_val_loss": 0.6616273341334868,
+      "best_epoch": 12,
+      "total_epochs": 23
+    },
+    "baseline": {
+      "variant": {
+        "name": "Baseline (No Enhancements)",
+        "use_multi_scale": false,
+        "use_cross_variate": false,
+        "use_global_pos": false
+      },
+      "test_metrics": {
+        "mae": 1.5401604310803272,
+        "mse": 8.090306634420836,
+        "rmse": 2.8443464336154336,
+        "mape": 112.79833292766885,
+        "r2": 0.9988457794254917
+      },
+      "total_parameters": 615704,
+      "component_parameters": {
+        "single_scale_patch": 2176,
+        "encoder": 595072,
+        "prediction_head": 18456,
+        "total": 615704
+      },
+      "best_val_loss": 0.6642364941746275,
+      "best_epoch": 11,
+      "total_epochs": 22
+    }
+  }
+}

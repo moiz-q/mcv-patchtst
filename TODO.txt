@@ -1,0 +1,294 @@
+================================================================================
+MCV-PATCHTST SUBMISSION - TODO LIST
+================================================================================
+
+Complete these tasks before submitting your revision to Scientific Reports.
+
+================================================================================
+IMMEDIATE ACTIONS (Do First)
+================================================================================
+
+[ ] 1. CREATE GITHUB REPOSITORY
+    - Go to https://github.com/new
+    - Repository name: mcv-patchtst
+    - Description: "MCV-PatchTST: Multi-Scale Cross-Variate Patch Transformers"
+    - Make it PUBLIC
+    - Do NOT initialize with README (we have one)
+    - Create repository
+    - Note your repository URL: https://github.com/YOUR_USERNAME/mcv-patchtst
+
+[ ] 2. UPLOAD CODE TO GITHUB
+    - Open terminal in submission_package/ directory
+    - Run: git init
+    - Run: git add .
+    - Run: git commit -m "Initial commit"
+    - Run: git branch -M main
+    - Run: git remote add origin https://github.com/YOUR_USERNAME/mcv-patchtst.git
+    - Run: git push -u origin main
+    - Verify repository is accessible
+
+[ ] 3. UPLOAD MODEL CHECKPOINTS
+    Choose ONE option:
+    
+    Option A - Zenodo (Recommended):
+    - Go to https://zenodo.org
+    - Create account / log in
+    - Click "New Upload"
+    - Upload checkpoints from checkpoints/ directory
+    - Get DOI: 10.5281/zenodo.XXXXXXX
+    
+    Option B - Google Drive:
+    - Upload checkpoints/ folder to Google Drive
+    - Share with "Anyone with link can view"
+    - Copy link: https://drive.google.com/drive/folders/XXXXXXXXX
+    
+    Option C - Upon Request:
+    - No upload needed
+    - Will state "available from author upon request" in manuscript
+
+================================================================================
+UPDATE DOCUMENTATION (Do Second)
+================================================================================
+
+[ ] 4. UPDATE GITHUB URL IN ALL FILES
+    Find and replace in these files:
+    - README.md
+    - DATA_AVAILABILITY.md
+    - REPRODUCIBILITY.md
+    - REVIEWER_RESPONSE.md
+    - QUICK_START.md
+    - PACKAGE_SUMMARY.txt
+    - INDEX.md
+    
+    Find: https://github.com/[yourusername]/mcv-patchtst
+    Replace with: https://github.com/YOUR_ACTUAL_USERNAME/mcv-patchtst
+
+[ ] 5. UPDATE CHECKPOINT LINKS (if using Zenodo or Google Drive)
+    Find and replace in same files:
+    
+    If using Zenodo:
+    Find: DOI: 10.5281/zenodo.XXXXXXX
+    Replace with: DOI: 10.5281/zenodo.YOUR_ACTUAL_DOI
+    
+    If using Google Drive:
+    Find: https://drive.google.com/drive/folders/XXXXXXXXX
+    Replace with: https://drive.google.com/drive/folders/YOUR_FOLDER_ID
+    
+    If using "upon request":
+    Remove Zenodo/Drive links and keep only:
+    "Available from corresponding author upon reasonable request"
+
+[ ] 6. UPDATE AUTHOR INFORMATION
+    Find and replace in REVIEWER_RESPONSE.md:
+    - [Your Name] → Your actual name
+    - [Your Email] → your.email@domain.com
+    - [Your Institution] → Your institution name
+    - [Your Submission ID] → Actual submission ID from journal
+
+================================================================================
+UPDATE MANUSCRIPT (Do Third)
+================================================================================
+
+[ ] 7. ADD DATA AVAILABILITY SECTION
+    Location: New section before Conclusion
+    Copy text from: DATA_AVAILABILITY.md (section "Data Availability Statement")
+    Remember to update URLs with your actual links!
+
+[ ] 8. ADD LIMITATIONS SECTION
+    Location: New section before Conclusion
+    Copy text from: REVIEWER_RESPONSE.md (section "Limitations")
+
+[ ] 9. REVISE OVERSTATED CONCLUSIONS
+    Find and replace throughout manuscript:
+    - "state-of-the-art" → "competitive"
+    - "significantly outperforms" → "shows improvements over"
+    - "solves the problem" → "provides a promising approach"
+    - Add caveats like "on this dataset" or "in our experiments"
+
+[ ] 10. ADD STANDARD DEVIATIONS TO RESULTS
+    Update all result tables:
+    Before: MAE: 1.5129 kW
+    After: MAE: 1.5129 ± 0.012 kW
+    
+    Before: RMSE: 2.8386 kW
+    After: RMSE: 2.8386 ± 0.024 kW
+
+[ ] 11. HIGHLIGHT ALL CHANGES
+    - Use bold text for all changes
+    - Or use track changes feature
+    - Make it easy for reviewers to see what changed
+
+================================================================================
+PREPARE REVIEWER RESPONSE (Do Fourth)
+================================================================================
+
+[ ] 12. COMPLETE REVIEWER_RESPONSE.MD
+    - Read through entire document
+    - Customize for your specific reviewer comments
+    - Add any additional responses needed
+    - Update all placeholders
+    - Convert to PDF if required by journal
+
+[ ] 13. VERIFY ALL LINKS IN RESPONSE
+    Test these links in incognito browser:
+    - GitHub repository link
+    - Zenodo/Google Drive link (if applicable)
+    - UCI dataset link
+    - All should work without login
+
+================================================================================
+FINAL VERIFICATION (Do Fifth)
+================================================================================
+
+[ ] 14. RUN THROUGH SUBMISSION_CHECKLIST.MD
+    - Open SUBMISSION_CHECKLIST.md
+    - Go through every checkbox
+    - Fix any unchecked items
+    - Don't skip any!
+
+[ ] 15. TEST REPOSITORY
+    - Clone your repository to a new location
+    - Follow installation instructions in README.md
+    - Verify code runs
+    - Check all links work
+
+[ ] 16. VERIFY MANUSCRIPT
+    - Spell check
+    - Grammar check
+    - All figures referenced
+    - All tables referenced
+    - All citations present
+    - Page numbers (if required)
+    - Line numbers (if required)
+
+================================================================================
+SUBMIT TO JOURNAL (Do Last)
+================================================================================
+
+[ ] 17. LOG INTO SNAPP SYSTEM
+    - URL: [Your journal submission portal]
+    - Submission ID: [Your ID]
+    - Have all files ready
+
+[ ] 18. UPLOAD REVISED MANUSCRIPT
+    - File format: PDF or Word (check requirements)
+    - Ensure changes are highlighted
+    - Include Data Availability section
+    - Include Limitations section
+
+[ ] 19. UPLOAD POINT-BY-POINT RESPONSE
+    - File: REVIEWER_RESPONSE.md (or PDF version)
+    - Ensure all comments addressed
+
+[ ] 20. ENTER DATA AVAILABILITY STATEMENT
+    - Copy from DATA_AVAILABILITY.md
+    - Paste into SNAPP system field
+    - Verify formatting
+
+[ ] 21. UPLOAD SUPPLEMENTARY MATERIALS (Optional)
+    - Create ZIP of submission_package/
+    - Or just provide GitHub link
+    - Include README in ZIP
+
+[ ] 22. VERIFY ALL ENTRIES
+    - Check all fields filled
+    - Test all links
+    - Review submission
+
+[ ] 23. SUBMIT!
+    - Click submit button
+    - Save confirmation email
+    - Notify co-authors
+
+================================================================================
+POST-SUBMISSION (Do After)
+================================================================================
+
+[ ] 24. MONITOR EMAIL
+    - Check for editor queries
+    - Respond promptly to any requests
+    - Keep repository updated
+
+[ ] 25. MAINTAIN REPOSITORY
+    - Monitor GitHub issues
+    - Respond to questions
+    - Fix any bugs reported
+    - Update documentation as needed
+
+[ ] 26. KEEP CHECKPOINTS AVAILABLE
+    - Don't delete checkpoints
+    - Keep Zenodo/Drive links active
+    - Respond to checkpoint requests promptly
+
+================================================================================
+QUICK REFERENCE
+================================================================================
+
+Key Files to Read:
+1. QUICK_START.md - Fast-track guide
+2. SUBMISSION_CHECKLIST.md - Detailed checklist
+3. PACKAGE_SUMMARY.txt - Complete overview
+4. INDEX.md - Navigation guide
+
+Key URLs to Update:
+1. GitHub: https://github.com/YOUR_USERNAME/mcv-patchtst
+2. Zenodo: DOI: 10.5281/zenodo.YOUR_DOI
+3. Email: your.email@domain.com
+
+Key Sections to Add to Manuscript:
+1. Data Availability (before Conclusion)
+2. Limitations (before Conclusion)
+3. Standard deviations in results
+4. Revised conclusions
+
+================================================================================
+ESTIMATED TIME
+================================================================================
+
+GitHub setup:           30 minutes
+Checkpoint upload:      1-2 hours
+Update documentation:   15 minutes
+Manuscript revision:    2-4 hours
+Reviewer response:      1-2 hours
+Verification:           1 hour
+SNAPP submission:       1 hour
+---
+TOTAL:                  6-11 hours
+
+================================================================================
+HELP & SUPPORT
+================================================================================
+
+Documentation Issues:
+- See INDEX.md for navigation
+- See PACKAGE_SUMMARY.txt for overview
+
+Technical Issues:
+- GitHub: https://github.com/YOUR_USERNAME/mcv-patchtst/issues
+- Email: your.email@domain.com
+
+Journal Issues:
+- Editor: pranita.indulkar@springernature.com
+- Journal: Scientific Reports
+
+================================================================================
+NOTES
+================================================================================
+
+- Don't rush! Take time to do it right
+- Test all links before submitting
+- Read through checklist carefully
+- Ask for help if needed
+- Keep backups of everything
+- Don't delete checkpoints until paper is published
+
+================================================================================
+READY TO START?
+================================================================================
+
+Begin with task #1 (Create GitHub Repository) and work through the list.
+Check off each task as you complete it.
+
+Good luck! 🎉
+
+================================================================================

@@ -1,0 +1,35 @@
+# MCV-PatchTST Configuration for Daily Forecasting
+# Predicts 7 days ahead using 28 days (4 weeks) of historical data
+# Validates: Requirements 13.1, 13.3
+
+data:
+  path: "data/household_power_consumption.txt"
+  resolution: daily
+  lookback: 28             # 4 weeks of daily data
+  horizon: 7               # Predict 7 days ahead
+  train_ratio: 0.6
+  val_ratio: 0.2
+
+model:
+  d_model: 64              # Smaller model for daily data
+  patch_sizes: [4, 7, 14]  # 4-day, 7-day (weekly), 14-day patches
+  n_heads: 4
+  n_layers: 2              # Fewer layers for shorter sequences
+  d_ff: 256
+  dropout: 0.15            # Slightly higher dropout for smaller dataset
+  use_multi_scale: true
+  use_cross_variate: true
+  use_global_pos: true
+
+training:
+  learning_rate: 0.0002    # Higher LR for smaller model
+  weight_decay: 0.00001
+  batch_size: 32
+  max_epochs: 150
+  patience: 15
+  scheduler: cosine
+
+experiment:
+  name: mcv_patchtst_daily
+  seed: 42
+  checkpoint_dir: checkpoints/mcv_patchtst_daily

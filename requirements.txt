@@ -1,0 +1,18 @@
+# Core dependencies
+# torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.65.0
+
+# Wavelet processing
+PyWavelets>=1.4.0
+
+# Testing
+hypothesis>=6.82.0
+pytest>=7.4.0
+
+# Data loading
+ucimlrepo>=0.0.3
+
+# Configuration
+pyyaml>=6.0

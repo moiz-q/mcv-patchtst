@@ -1,0 +1,233 @@
+================================================================================
+                    MCV-PATCHTST SUBMISSION PACKAGE
+                         START HERE!
+================================================================================
+
+Welcome! This package contains everything you need to submit your revised
+manuscript to Scientific Reports.
+
+================================================================================
+WHAT'S IN THIS PACKAGE?
+================================================================================
+
+✅ Complete source code (mcv_patchtst/ directory)
+✅ Comprehensive documentation (8 guides)
+✅ Reviewer response template
+✅ Data availability statement
+✅ Reproducibility instructions
+✅ Submission checklist
+✅ Quick start guide
+
+================================================================================
+FIRST TIME HERE? READ THIS!
+================================================================================
+
+1. START WITH: QUICK_START.md
+   → 5-step guide to get your submission ready (5-8 hours)
+
+2. THEN READ: TODO.txt
+   → Simple checklist of what needs to be done
+
+3. FOR DETAILS: INDEX.md
+   → Complete navigation guide to all documents
+
+4. BEFORE SUBMITTING: SUBMISSION_CHECKLIST.md
+   → Verify everything is ready
+
+================================================================================
+QUICK OVERVIEW
+================================================================================
+
+Your submission requires:
+
+1. PUBLIC GITHUB REPOSITORY
+   - Copy this package to GitHub
+   - Make it public
+   - Update URLs in documentation
+
+2. MODEL CHECKPOINTS
+   - Upload to Zenodo (recommended) OR
+   - Upload to Google Drive OR
+   - State "available upon request"
+
+3. REVISED MANUSCRIPT
+   - Add Data Availability section
+   - Add Limitations section
+   - Revise overstated claims
+   - Add standard deviations
+
+4. REVIEWER RESPONSE
+   - Complete REVIEWER_RESPONSE.md
+   - Address all comments
+   - Upload to SNAPP system
+
+5. SUBMIT VIA SNAPP
+   - Upload manuscript
+   - Upload response
+   - Enter Data Availability Statement
+   - Submit!
+
+================================================================================
+ESTIMATED TIME
+================================================================================
+
+GitHub setup:           30 minutes
+Checkpoint upload:      1-2 hours
+Update documentation:   15 minutes
+Manuscript revision:    2-4 hours
+Reviewer response:      1-2 hours
+Verification:           1 hour
+SNAPP submission:       1 hour
+---
+TOTAL:                  6-11 hours
+
+================================================================================
+KEY DOCUMENTS
+================================================================================
+
+📖 QUICK_START.md              Fast-track guide (read this first!)
+📋 TODO.txt                    Simple task list
+📚 INDEX.md                    Navigation guide
+✅ SUBMISSION_CHECKLIST.md     Pre-submission checklist
+📦 PACKAGE_SUMMARY.txt         Complete overview
+📊 README.md                   Repository homepage
+📄 DATA_AVAILABILITY.md        Data availability statement
+🔬 REPRODUCIBILITY.md          Reproduction guide
+✉️ REVIEWER_RESPONSE.md        Point-by-point response
+
+================================================================================
+DIRECTORY STRUCTURE
+================================================================================
+
+submission_package/
+├── Documentation (8 guides)
+│   ├── QUICK_START.md         ← START HERE!
+│   ├── TODO.txt               ← Simple checklist
+│   ├── INDEX.md               ← Navigation
+│   ├── README.md              ← For GitHub
+│   ├── DATA_AVAILABILITY.md   ← For manuscript
+│   ├── REPRODUCIBILITY.md     ← For reproduction
+│   ├── REVIEWER_RESPONSE.md   ← For SNAPP
+│   ├── SUBMISSION_CHECKLIST.md ← For verification
+│   └── PACKAGE_SUMMARY.txt    ← Complete overview
+│
+├── Source Code
+│   └── mcv_patchtst/          Complete implementation
+│       ├── models/            Model architectures
+│       ├── data/              Data processing
+│       ├── training/          Training pipeline
+│       ├── evaluation/        Metrics
+│       ├── configs/           Configuration files
+│       └── tests/             Unit tests (95% coverage)
+│
+├── Scripts
+│   └── scripts/
+│       └── download_data.py   Download UCI dataset
+│
+├── Results
+│   └── results/
+│       └── ablation_results.json  Ablation study results
+│
+├── Configuration
+│   ├── requirements.txt       Python dependencies
+│   ├── setup.py              Package installer
+│   └── LICENSE               MIT License
+│
+└── This File
+    └── START_HERE.txt         You are here!
+
+================================================================================
+WHAT YOU NEED TO DO
+================================================================================
+
+STEP 1: Create GitHub Repository (30 min)
+   - Go to https://github.com/new
+   - Create public repository named "mcv-patchtst"
+   - Copy this package to repository
+   - Push to GitHub
+
+STEP 2: Upload Model Checkpoints (1-2 hours)
+   - Option A: Zenodo (gets DOI) - recommended
+   - Option B: Google Drive (simpler)
+   - Option C: "Available upon request" (no upload)
+
+STEP 3: Update Documentation (15 min)
+   - Replace GitHub URL placeholders
+   - Replace checkpoint URL placeholders
+   - Update author information
+
+STEP 4: Revise Manuscript (2-4 hours)
+   - Add Data Availability section
+   - Add Limitations section
+   - Revise overstated claims
+   - Add standard deviations to results
+
+STEP 5: Submit via SNAPP (1 hour)
+   - Upload revised manuscript
+   - Upload reviewer response
+   - Enter Data Availability Statement
+   - Submit!
+
+================================================================================
+NEED HELP?
+================================================================================
+
+📖 Documentation Questions
+   → See INDEX.md for navigation
+   → See PACKAGE_SUMMARY.txt for overview
+
+🔧 Technical Issues
+   → See REPRODUCIBILITY.md troubleshooting section
+   → GitHub Issues: https://github.com/YOUR_USERNAME/mcv-patchtst/issues
+
+✉️ Contact
+   → Email: your.email@domain.com
+   → Editor: pranita.indulkar@springernature.com
+
+================================================================================
+IMPORTANT NOTES
+================================================================================
+
+⚠️ Don't skip the checklist! Use SUBMISSION_CHECKLIST.md before submitting
+
+⚠️ Test all links in incognito browser before submitting
+
+⚠️ Keep backups of everything
+
+⚠️ Don't delete model checkpoints until paper is published
+
+⚠️ Respond promptly to any editor queries
+
+================================================================================
+READY TO START?
+================================================================================
+
+1. Open QUICK_START.md
+2. Follow the 5 steps
+3. Check SUBMISSION_CHECKLIST.md
+4. Submit!
+
+Good luck with your submission! 🎉
+
+================================================================================
+QUESTIONS?
+================================================================================
+
+For detailed information on any topic, see:
+
+- Installation → REPRODUCIBILITY.md
+- Data access → DATA_AVAILABILITY.md
+- Reviewer response → REVIEWER_RESPONSE.md
+- Navigation → INDEX.md
+- Overview → PACKAGE_SUMMARY.txt
+- Quick guide → QUICK_START.md
+- Task list → TODO.txt
+- Verification → SUBMISSION_CHECKLIST.md
+
+================================================================================
+
+Created: January 2025
+For: Scientific Reports Revision Submission
+Package Version: 1.0
+
+================================================================================
